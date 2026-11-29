@@ -46,6 +46,7 @@ PASS JSON-LD @id references resolve
 PASS no FAQPage/HowTo (page has no real FAQ markup)
 PASS JSON-LD name/description match visible title/description
 PASS no real name in HTML (apart from the planned github.io host, same as Fresh Start)
+PASS self-test: a personal-name path on the host is not exempt (https://brianallengit.github.io/brian-allen/ still fails)
 PASS robots.txt allows all and names sitemap
 PASS sitemap.xml loc and alternates
 PASS llms.txt starts with H1
