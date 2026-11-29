@@ -375,6 +375,7 @@ def page():
 <p class="lead">{lead_en}</p>
 {en}
 </div>
+<section class="panel no-print" id="mas-ayuda"><div class="es"><h2 id="mas-ayuda-h">Más ayuda</h2><p>Otras páginas gratuitas que te pueden servir.</p><div class="calls"><a class="btn secondary" href="https://brianallengit.github.io/conoce-tus-derechos-az/">Conoce tus derechos</a><a class="btn secondary" href="https://brianallengit.github.io/renueva-daca-az/">Renueva tu DACA</a><a class="btn secondary" href="https://brianallengit.github.io/">Ayuda en Phoenix: todas las herramientas</a></div></div><div class="en" lang="en"><h2 id="mas-ayuda-h-en">More help</h2><p>Other free pages that may help.</p><div class="calls"><a class="btn secondary" href="https://brianallengit.github.io/conoce-tus-derechos-az/?lang=en"><span lang="en">Know your rights</span></a><a class="btn secondary" href="https://brianallengit.github.io/renueva-daca-az/?lang=en"><span lang="en">Renew your DACA</span></a><a class="btn secondary" href="https://brianallengit.github.io/en/" lang="en">Help in Phoenix: all the tools</a></div></div></section>
 </main>
 
 <footer>

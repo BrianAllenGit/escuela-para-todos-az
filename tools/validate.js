@@ -31,7 +31,7 @@ ok(ld['@context'] === 'https://schema.org', 'JSON-LD @context');
 const ids = new Set(g.map(x => x['@id'])); ok(g.every(x => Object.values(x).every(v => !(v && v['@id'] && Object.keys(v).length === 1) || ids.has(v['@id']))), 'JSON-LD @id references resolve');
 ok(!/FAQPage|HowTo/.test(m[1]), 'no FAQPage/HowTo (page has no real FAQ markup)');
 ok(by('WebPage').name === un(title) && by('WebSite').description === un(desc), 'JSON-LD name/description match visible title/description');
-ok(!/Brian|Allen/i.test(html.replace(/https:\/\/brianallengit\.github\.io\/escuela-para-todos-az\//g, '')), 'no real name in HTML (apart from the planned github.io host, same as Fresh Start)');
+ok(!/Brian|Allen/i.test(html.replace(/https:\/\/brianallengit\.github\.io\/[a-z-]*\/?(\?lang=en)?/g, '')), 'no real name in HTML (apart from the planned github.io host, same as Fresh Start)');
 // robots, sitemap, llms, manifest
 const robots = fs.readFileSync(R + 'robots.txt', 'utf8'); ok(/User-agent: \*/.test(robots) && robots.includes(`Sitemap: ${SITE}sitemap.xml`), 'robots.txt allows all and names sitemap');
 const sm = fs.readFileSync(R + 'sitemap.xml', 'utf8'); ok(sm.includes(`<loc>${SITE}</loc>`) && /hreflang="es"/.test(sm) && /hreflang="en"/.test(sm) && /hreflang="x-default"/.test(sm) && /^<\?xml/.test(sm), 'sitemap.xml loc and alternates');
