@@ -2,7 +2,7 @@
 
 "Can my child go to public school in Arizona?" A free, ad-free, zero-tracking, Spanish-first page (Spanish and English) for parents and guardians in Arizona. The answer is not written by us: it is what the U.S. Department of Education, the U.S. Department of Justice, the Arizona Legislature and the ACLU of Arizona say, quoted word for word with credit.
 
-Status: private draft. Not published. Planned address once shipped: https://brianallengit.github.io/escuela-para-todos-az/
+Status: private draft. Not published. Planned address once shipped: https://camino.earth/escuela-para-todos-az/
 
 ## What the page does
 

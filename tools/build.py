@@ -14,7 +14,7 @@ import re
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CHECKED = "2026-11-27"
 CHECKED_TXT = {"es": "27 de noviembre de 2026", "en": "November 27, 2026"}
-SITE_URL = "https://brianallengit.github.io/escuela-para-todos-az/"
+SITE_URL = "https://camino.earth/escuela-para-todos-az/"
 NAME = "Escuela para todos · Arizona"
 E = html.escape
 
@@ -375,7 +375,7 @@ def page():
 <p class="lead">{lead_en}</p>
 {en}
 </div>
-<section class="panel no-print" id="mas-ayuda"><div class="es"><h2 id="mas-ayuda-h">Más ayuda</h2><p>Otras páginas gratuitas que te pueden servir.</p><div class="calls"><a class="btn secondary" href="https://brianallengit.github.io/conoce-tus-derechos-az/">Conoce tus derechos</a><a class="btn secondary" href="https://brianallengit.github.io/renueva-daca-az/">Renueva tu DACA</a><a class="btn secondary" href="https://brianallengit.github.io/">Ayuda en Phoenix: todas las herramientas</a></div></div><div class="en" lang="en"><h2 id="mas-ayuda-h-en">More help</h2><p>Other free pages that may help.</p><div class="calls"><a class="btn secondary" href="https://brianallengit.github.io/conoce-tus-derechos-az/?lang=en">Know your rights</a><a class="btn secondary" href="https://brianallengit.github.io/renueva-daca-az/?lang=en">Renew your DACA</a><a class="btn secondary" href="https://brianallengit.github.io/en/" lang="en">Help in Phoenix: all the tools</a></div></div></section>
+<section class="panel no-print" id="mas-ayuda"><div class="es"><h2 id="mas-ayuda-h">Más ayuda</h2><p>Otras páginas gratuitas que te pueden servir.</p><div class="calls"><a class="btn secondary" href="https://camino.earth/conoce-tus-derechos-az/">Conoce tus derechos</a><a class="btn secondary" href="https://camino.earth/renueva-daca-az/">Renueva tu DACA</a><a class="btn secondary" href="https://camino.earth/">Ayuda en Phoenix: todas las herramientas</a></div></div><div class="en" lang="en"><h2 id="mas-ayuda-h-en">More help</h2><p>Other free pages that may help.</p><div class="calls"><a class="btn secondary" href="https://camino.earth/conoce-tus-derechos-az/?lang=en">Know your rights</a><a class="btn secondary" href="https://camino.earth/renueva-daca-az/?lang=en">Renew your DACA</a><a class="btn secondary" href="https://camino.earth/en/" lang="en">Help in Phoenix: all the tools</a></div></div></section>
 </main>
 
 <footer>

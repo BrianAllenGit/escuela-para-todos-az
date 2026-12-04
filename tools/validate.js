@@ -1,6 +1,6 @@
 // Offline checks of the built HTML: head tags, JSON-LD shape, sitemap, robots, manifest, llms.txt, files and image sizes.
 const fs = require('fs'); const zlib = require('zlib');
-const R = '/site/'; const SITE = 'https://brianallengit.github.io/escuela-para-todos-az/';
+const R = '/site/'; const SITE = 'https://camino.earth/escuela-para-todos-az/';
 const html = fs.readFileSync(R + 'index.html', 'utf8'); const head = html.slice(0, html.indexOf('</head>'));
 let fail = 0; const ok = (c, m) => { if (!c) fail++; console.log((c ? 'PASS ' : 'FAIL ') + m); };
 const meta = (k, v) => { const m = new RegExp(`<meta ${k}="${v}" content="([^"]*)"`).exec(head); return m && m[1]; };
@@ -31,9 +31,9 @@ ok(ld['@context'] === 'https://schema.org', 'JSON-LD @context');
 const ids = new Set(g.map(x => x['@id'])); ok(g.every(x => Object.values(x).every(v => !(v && v['@id'] && Object.keys(v).length === 1) || ids.has(v['@id']))), 'JSON-LD @id references resolve');
 ok(!/FAQPage|HowTo/.test(m[1]), 'no FAQPage/HowTo (page has no real FAQ markup)');
 ok(by('WebPage').name === un(title) && by('WebSite').description === un(desc), 'JSON-LD name/description match visible title/description');
-const SITE_URL_RE = /https:\/\/brianallengit\.github\.io\/(?:(?:conoce-tus-derechos-az|renueva-daca-az|escuela-para-todos-az|verifica-tu-ayuda-az|ser-querido-detenido-az|calor-ayuda-phx|verifica-vivienda-sobria-az|es-real-esta-llamada-az|fresh-start-resume|en)(?![a-z0-9-]))?\/?(?:\?lang=en)?/gi; // only the host and the nine known slugs (and /en/) are exempt
+const SITE_URL_RE = /https:\/\/camino\.earth\/(?:(?:conoce-tus-derechos-az|renueva-daca-az|escuela-para-todos-az|verifica-tu-ayuda-az|ser-querido-detenido-az|calor-ayuda-phx|verifica-vivienda-sobria-az|es-real-esta-llamada-az|fresh-start-resume|en)(?![a-z0-9-]))?\/?(?:\?lang=en)?/gi; // only the host and the nine known slugs (and /en/) are exempt
 ok(!/Brian|Allen/i.test(html.replace(SITE_URL_RE, '')), 'no real name in HTML (apart from the planned github.io host, same as Fresh Start)');
-ok(/Brian|Allen/i.test('https://brianallengit.github.io/brian-allen/'.replace(SITE_URL_RE, '')), 'self-test: a personal-name path on the host is not exempt (https://brianallengit.github.io/brian-allen/ still fails)');
+ok(/Brian|Allen/i.test('https://camino.earth/brian-allen/'.replace(SITE_URL_RE, '')), 'self-test: a personal-name path on the host is not exempt (https://camino.earth/brian-allen/ still fails)');
 // robots, sitemap, llms, manifest
 const robots = fs.readFileSync(R + 'robots.txt', 'utf8'); ok(/User-agent: \*/.test(robots) && robots.includes(`Sitemap: ${SITE}sitemap.xml`), 'robots.txt allows all and names sitemap');
 const sm = fs.readFileSync(R + 'sitemap.xml', 'utf8'); ok(sm.includes(`<loc>${SITE}</loc>`) && /hreflang="es"/.test(sm) && /hreflang="en"/.test(sm) && /hreflang="x-default"/.test(sm) && /^<\?xml/.test(sm), 'sitemap.xml loc and alternates');

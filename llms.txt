@@ -15,8 +15,8 @@
 - Open the page, pick Spanish or English, read the quoted answer, use the steps. It works without JavaScript, stores nothing and has no analytics. The English view is the same page at ?lang=en.
 
 ## Key links
-- Page: https://brianallengit.github.io/escuela-para-todos-az/
-- English view: https://brianallengit.github.io/escuela-para-todos-az/?lang=en
+- Page: https://camino.earth/escuela-para-todos-az/
+- English view: https://camino.earth/escuela-para-todos-az/?lang=en
 
 ## Sources
 - ED/NCELA family guide (Spanish): https://ncela.ed.gov/sites/default/files/2023-04/enrolling-spanish.pdf
