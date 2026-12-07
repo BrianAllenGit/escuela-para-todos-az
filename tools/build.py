@@ -222,8 +222,8 @@ def content(lang):
           btn(SOURCES["azag_civil"][0], T("Cuestionario de derechos civiles del Fiscal General de Arizona (en inglés)", "Arizona Attorney General civil rights questionnaire"), "primary"),
           ]),
     ]
-    hint = T("El formulario del Departamento de Educación está solo en inglés. Esa página dice que ofrece ayuda gratis con otros idiomas: 1-800-872-5327 (1-800-USA-LEARN).",
-             "The Department of Education form is in English only. That page says it offers free language help: 1-800-872-5327 (1-800-USA-LEARN).")
+    hint = T("El formulario del Departamento de Educación está solo en inglés. Esa página dice que ofrece ayuda gratis con otros idiomas: <a href='tel:+18008725327'>1-800-872-5327</a> (1-800-USA-LEARN).",
+             "The Department of Education form is in English only. That page says it offers free language help: <a href='tel:+18008725327'>1-800-872-5327</a> (1-800-USA-LEARN).")
     body = '<p>%s</p><ol class="steps">%s</ol><p class="hint">%s</p>' % (
         T("Haz esto ahora. Cada botón abre una página oficial.", "Do this now. Each button opens an official page."),
         "".join('<li><p>%s</p><div class="calls">%s</div></li>' % (t, "".join(b)) for t, b in steps), hint)
